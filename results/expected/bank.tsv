@@ -1,0 +1,49 @@
+# alpha=0.05
+# permutations=100
+# threshold=4.7094241777e-5
+# significant_patterns=44
+pattern	support	positives	p_raw	p_adjusted	adjusted_count
+housing=no,loan=no	1677	283	1.36643263405e-17	0	0
+default=no,housing=no,loan=no	1660	279	6.33056236513e-17	0	0
+housing=no	1962	301	1.7259151912e-12	0	0
+default=no,housing=no	1931	295	8.11178533092e-12	0	0
+job=retired,default=no,housing=no,loan=no	161	46	1.54447021673e-9	0	0
+job=retired,default=no,loan=no	197	52	2.78571850669e-9	0	0
+job=retired,loan=no	198	52	3.37976990058e-9	0	0
+job=retired,default=no,housing=no	178	47	1.68604346904e-8	0	0
+job=retired,housing=no	180	47	2.47456590188e-8	0	0
+marital=single,default=no,housing=no,loan=no	486	94	6.53669937221e-8	0	0
+marital=single,housing=no,loan=no	493	95	6.62744667816e-8	0	0
+job=retired,default=no	227	54	6.98959577745e-8	0	0
+job=retired	230	54	1.1207711274e-7	0	0
+education=tertiary,housing=no,loan=no	614	111	1.54475891367e-7	0	0
+education=tertiary,default=no,housing=no,loan=no	610	110	2.05463732618e-7	0	0
+loan=no	3830	478	3.04372502449e-7	0	0
+marital=single,housing=no	560	101	7.39967687094e-7	0	0
+job=retired,marital=divorced,default=no,housing=no	33	15	9.86958957645e-7	0	0
+marital=single,default=no,housing=no	550	99	1.08088405976e-6	0	0
+education=secondary,housing=no,loan=no	711	121	1.18632815261e-6	0	0
+education=secondary,default=no,housing=no,loan=no	699	119	1.47319391753e-6	0	0
+job=retired,marital=divorced,default=no,housing=no,loan=no	30	14	1.54416913652e-6	0	0
+job=retired,marital=divorced,housing=no	34	15	1.58124471734e-6	0	0
+default=no,loan=no	3779	471	1.63322042418e-6	0	0
+education=tertiary,default=no,loan=no	1163	179	1.92323287668e-6	0	0
+education=tertiary,loan=no	1176	180	2.62279656915e-6	0.01	1
+marital=single,education=tertiary,default=no,housing=no,loan=no	222	49	3.14410152248e-6	0.01	1
+marital=single,education=tertiary,housing=no,loan=no	224	49	4.12216908209e-6	0.01	1
+job=retired,marital=divorced,default=no,loan=no	37	15	5.72719192672e-6	0.01	1
+job=retired,marital=divorced,default=no	42	16	7.29031570691e-6	0.01	1
+education=tertiary,housing=no	687	114	9.65029075755e-6	0.02	2
+education=tertiary,default=no,housing=no	680	113	9.97296052969e-6	0.02	2
+job=retired,education=tertiary,default=no,loan=no	26	12	1.01958252444e-5	0.02	2
+job=retired,marital=divorced	43	16	1.03943168228e-5	0.02	2
+job=retired,education=tertiary,default=no	31	13	1.57254712315e-5	0.03	3
+marital=single,education=tertiary,default=no,housing=no	241	50	1.58130990117e-5	0.03	3
+job=retired,marital=married,default=no,housing=no,loan=no	124	31	1.70283484933e-5	0.03	3
+marital=divorced,housing=no,loan=no	185	41	1.87879229741e-5	0.03	3
+job=retired,marital=divorced,education=secondary,default=no,housing=no	13	8	2.24358994004e-5	0.03	3
+marital=single,education=tertiary,housing=no	244	50	2.25437257972e-5	0.03	3
+job=retired,marital=divorced,education=secondary,default=no,housing=no,loan=no	10	7	2.28206033359e-5	0.03	3
+job=retired,marital=married,default=no,loan=no	152	35	3.33298988957e-5	0.03	3
+job=retired,marital=married,loan=no	153	35	3.86258830977e-5	0.03	3
+job=retired,marital=divorced,education=secondary,housing=no	14	8	4.7094241777e-5	0.05	5

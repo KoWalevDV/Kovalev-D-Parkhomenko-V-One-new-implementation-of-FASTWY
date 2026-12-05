@@ -1,0 +1,2 @@
+GCC 15.2.0, -std=c++20 -O3 -DNDEBUG, Windows 10
+SHA-256 fastwy-direct.exe: e2a515ace637e3ba142e9249cd812c30269310f0465fe4af4282d47e9cef0b6c

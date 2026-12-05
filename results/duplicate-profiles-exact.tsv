@@ -1,0 +1,6 @@
+# alpha=0.05
+# permutations=70
+# threshold=1.42857142857e-2
+# significant_patterns=1
+pattern	support	positives	p_raw	p_adjusted	adjusted_count
+A	4	4	1.42857142857e-2	0.0285714285714	2

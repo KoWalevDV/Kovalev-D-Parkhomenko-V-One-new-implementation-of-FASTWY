@@ -1,0 +1,19 @@
+# alpha=0.05
+# permutations=100
+# threshold=4.37235293049e-5
+# significant_patterns=14
+pattern	support	positives	p_raw	p_adjusted	adjusted_count
+f5=yes,f6=3	30	23	2.35559912965e-8	0	0
+f6=3	85	45	4.79963668117e-8	0	0
+f5=yes,f6=3,f7=left	18	16	1.11081935873e-7	0	0
+f5=yes,f6=3,f7=left,f9=yes	11	11	9.88064870279e-7	0	0
+f6=3,f7=left,f9=yes	16	14	1.28176281561e-6	0	0
+f5=yes,f7=left	30	21	1.61056178454e-6	0	0
+f5=yes,f7=left,f9=yes	17	14	5.4870129044e-6	0	0
+f5=yes	56	31	6.32313041021e-6	0	0
+f2=premeno,f6=3	37	23	1.10409872016e-5	0	0
+f6=3,f7=left	50	28	1.65054948251e-5	0.01	1
+f2=premeno,f5=yes,f6=3	16	13	1.70514506486e-5	0.02	2
+f6=3,f9=yes	29	19	2.70028165037e-5	0.02	2
+f5=yes,f6=3,f7=left,f8=left_low	11	10	3.01162172461e-5	0.03	3
+f5=yes,f6=3,f8=left_low	13	11	4.37235293049e-5	0.04	4
